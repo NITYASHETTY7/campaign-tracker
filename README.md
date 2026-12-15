@@ -44,3 +44,5 @@ The frontend starts at `http://localhost:5173` and proxies `/api/*` requests to 
 3. Output directory: `dist`
 4. Environment variable:
    - `VITE_API_URL=<your-deployed-backend-url>`
+  
+Live Deployment - https://campaign-tracker-9qoeyalvl-nityashetty7s-projects.vercel.app/
